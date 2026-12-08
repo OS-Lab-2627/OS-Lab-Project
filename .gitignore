@@ -1,0 +1,6 @@
+# Your Telegram token goes in config/secrets.conf. NEVER commit it.
+config/secrets.conf
+
+# Generated at runtime - do not commit these
+state/collector.lock/
+*.tmp
