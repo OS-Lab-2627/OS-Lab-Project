@@ -1,9 +1,13 @@
 # <your script name>
 
 Name:
+
 Student ID:
-Role: Collector / Monitor   (delete one)
+
+Role: Collector / Monitor (delete one)
+
 Partner:
+
 Variant:
 
 ## What this does
@@ -13,20 +17,27 @@ Variant:
 ## How to run it
 
 ```bash
+
 ```
 
 ## Three worked examples
 
 ### 1.
+
 ```bash
+
 ```
 
 ### 2.
+
 ```bash
+
 ```
 
 ### 3.
+
 ```bash
+
 ```
 
 ## The two extras I chose
@@ -42,7 +53,3 @@ say what you chose, and say why.
 **Question:**
 **My choice:**
 **Why:**
-
-## Video
-
-Link:
